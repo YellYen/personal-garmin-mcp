@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Training log</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>Training log</h1>
+    <div class="fresh">
+      <span id="loaded" title="Garmin data is checked again when it is more than 15 minutes old"></span>
+      <button type="button" class="link" id="refresh">Refresh</button>
+    </div>
+  </header>
+  <div class="bar-top">
+    <div class="bar-inner">
+      <nav aria-label="Sections">
+        <a href="#overview">Overview</a>
+        <a href="#recovery">Recovery</a>
+        <a href="#load">Load</a>
+        <a href="#strength">Strength</a>
+        <a href="#activities">Activities</a>
+      </nav>
+      <div class="controls">
+        <div class="segmented" id="range" role="group" aria-label="Range">
+          <button type="button" data-days="7">7 days</button>
+          <button type="button" data-days="28">28 days</button>
+          <button type="button" data-days="90">90 days</button>
+        </div>
+        <div class="segmented" id="unit" role="group" aria-label="Weight unit">
+          <button type="button" data-unit="kg">kg</button>
+          <button type="button" data-unit="lb">lb</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p id="status" class="sr-only" role="status"></p>
+  <p id="problem" class="problem" role="alert" hidden></p>
+  <main id="view"></main>
+  <footer>Read-only, served from this computer. Not medical advice.</footer>
+  <script src="/charts.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

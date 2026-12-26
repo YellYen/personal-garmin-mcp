@@ -151,6 +151,21 @@ How sessions are matched:
 To disconnect, delete `.secrets/everfit-session.json` and `data/everfit/`, and remove the
 `personal-garmin-mcp:everfit` entry from your keychain.
 
+## Web dashboard
+
+You can also browse the same data yourself, without an AI assistant:
+
+```bash
+.venv/bin/python web.py
+```
+
+On Windows use `.venv\Scripts\python web.py`. Then open <http://127.0.0.1:8765>. It has five
+views: an overview of the last 7 days against the previous 4 weeks, recovery, training load
+beside the following night's sleep, strength, and activities. Use `--port` if 8765 is taken.
+
+It listens on your computer only, loads nothing from the internet and is read-only. It has no
+password, so other people who use this computer can open it while it is running.
+
 ## Try asking
 
 - "How does this week's sleep compare with the past month?"
