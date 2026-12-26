@@ -1,0 +1,13 @@
+repos:
+  - repo: local
+    hooks:
+      - id: block-private-files
+        name: block private files, API key and token
+        entry: python scripts/check_secrets.py
+        language: python
+        pass_filenames: false
+        always_run: true
+  - repo: https://github.com/Yelp/detect-secrets
+    rev: v1.5.0
+    hooks:
+      - id: detect-secrets

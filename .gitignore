@@ -1,0 +1,12 @@
+.secrets/
+data/
+.env
+.venv/
+logs
+*.log
+*.fit
+*.zip
+__pycache__/
+.pytest_cache/
+.DS_Store
+.claude/
